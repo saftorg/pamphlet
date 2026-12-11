@@ -1,0 +1,7 @@
+{
+  "domain": "ml.resurrection.pamphlet.saftapologetics.com",
+  "branch": "resurrection-ml",
+  "previews": false,
+  "build": "bun run generate",
+  "assets": ".output/public"
+}
