@@ -1,0 +1,9 @@
+{
+  "deploy": {
+    "domain": "en.resurrection.pamphlet.saftapologetics.com",
+    "branch": "resurrection-en",
+    "previews": false,
+    "build": "bun run generate",
+    "assets": ".output/public"
+  }
+}
