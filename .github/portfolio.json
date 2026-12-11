@@ -1,0 +1,9 @@
+{
+  "deploy": {
+    "domain": "en.belief.pamphlet.saftapologetics.com",
+    "branch": "belief-en",
+    "previews": false,
+    "build": "bun run generate",
+    "assets": ".output/public"
+  }
+}
