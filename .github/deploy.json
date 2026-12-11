@@ -1,0 +1,7 @@
+{
+  "domain": "ml.belief.pamphlet.saftapologetics.com",
+  "branch": "belief-ml",
+  "previews": false,
+  "build": "bun run generate",
+  "assets": ".output/public"
+}
